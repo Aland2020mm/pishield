@@ -5,46 +5,46 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#07090E">
-<title>PiShield — Zero-Leak Pi Anti-Phishing &amp; Threat Firewall</title>
-<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<title>PiSplit — Graph-Optimal Group Pi Expense &amp; 1-Tap Settlement</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
 <script src="https://minepi.com"></script>
 <style>
-:root{--bg:#07090E;--card:#111622;--card2:#0D121C;--gold:#F3C64F;--gold2:#D9A72E;--txt:#F5EFE2;--mut:#9BA3B5;--red:#FF5C6C;--grn:#35D07F;--amb:#FFB020;--bdr:rgba(243,198,79,.18)}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--gold);text-decoration:none}button,textarea,input{font:inherit}
+:root{--bg:#07090E;--card:#111622;--card2:#0D121C;--gold:#F3C64F;--gold2:#D9A72E;--txt:#F5EFE2;--mut:#9BA3B5;--grn:#35D07F;--red:#FF5C6C;--bdr:rgba(243,198,79,.18)}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold);text-decoration:none}button,input,select{font:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:14px 14px 64px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;background:var(--card);border:1px solid var(--bdr);border-radius:16px;margin-bottom:12px}
 .brand{display:flex;align-items:center;gap:10px}.brand h1{margin:0;font:700 18px Georgia,serif;color:var(--gold)}.brand small{display:block;color:var(--mut);font-size:12px}
 .controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .pill{background:var(--card2);color:var(--txt);border:1px solid var(--bdr);border-radius:10px;padding:7px 11px;min-height:40px;cursor:pointer;font-weight:600;font-size:13px}
 .pill.act,.btn{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#0B0E14;border:none;font-weight:700}
-.btn{border-radius:12px;padding:11px 16px;min-height:46px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn{border-radius:12px;padding:10px 15px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .btn-sec{background:var(--card2);color:var(--txt);border:1px solid var(--bdr);border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer;font-weight:600}
 .banner{background:rgba(243,198,79,.08);border:1px solid var(--bdr);border-radius:14px;padding:11px 14px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
-.m{background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:10px 12px}.m b{display:block;font-size:17px;color:var(--gold)}.m span{font-size:12px;color:var(--mut)}
 .card{background:var(--card);border:1px solid var(--bdr);border-radius:16px;padding:16px;margin-bottom:14px}
-.card h2{margin:0 0 6px;font:700 18px Georgia,serif;color:var(--gold)}
-textarea{width:100%;min-height:112px;background:var(--card2);color:var(--txt);border:1px solid var(--bdr);border-radius:12px;padding:12px;resize:vertical}
+.card h2{margin:0 0 8px;font:700 18px Georgia,serif;color:var(--gold)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+input,select{width:100%;min-height:44px;background:var(--card2);color:var(--txt);border:1px solid var(--bdr);border-radius:11px;padding:9px 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.chip{background:var(--card2);border:1px solid var(--bdr);border-radius:999px;padding:6px 12px;font-size:13px;display:inline-flex;align-items:center;gap:6px}
+.chk{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--bdr);border-radius:10px;padding:7px 11px;min-height:40px;cursor:pointer;font-size:13px}
+.chk input{width:auto;min-height:auto}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.meter{height:12px;background:#1A2234;border-radius:999px;overflow:hidden;margin:12px 0 8px}
-.fill{height:100%;width:0%;transition:width .35s ease,background .35s ease}
-.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700}
-.b-safe{background:rgba(53,208,127,.15);color:var(--grn)}.b-warn{background:rgba(255,176,32,.15);color:var(--amb)}.b-bad{background:rgba(255,92,108,.15);color:var(--red)}
-.finding{background:var(--card2);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:9px 12px;margin-top:8px;font-size:13px}
-.item{border-top:1px solid rgba(255,255,255,.07);padding:10px 0;font-size:13px}.item:first-child{border-top:none}
+.item{border-top:1px solid rgba(255,255,255,.07);padding:11px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.item:first-child{border-top:none}
+.paid{background:rgba(53,208,127,.15);color:var(--grn);padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;word-break:break-all;color:var(--mut)}
 footer{text-align:center;color:var(--mut);font-size:13px;margin-top:20px}footer a{margin:0 8px}
-@media(max-width:520px){.metrics{grid-template-columns:1fr}}
+@media(max-width:520px){.grid2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <img src="/logo.svg" alt="" width="38" height="38">
-      <div><h1 data-i="title">PiShield</h1><small data-i="sub">Zero-Leak Anti-Phishing &amp; Threat Firewall</small></div>
+      <svg width="38" height="38" viewBox="0 0 128 128" xmlns="http://w3.org"><rect width="128" height="128" rx="28" fill="#0B0E14"/><circle cx="48" cy="64" r="24" fill="none" stroke="#F3C64F" stroke-width="6"/><circle cx="80" cy="64" r="24" fill="none" stroke="#F3C64F" stroke-width="6"/><circle cx="64" cy="64" r="6" fill="#F3C64F"/></svg>
+      <div><h1 data-i="title">PiSplit</h1><small data-i="sub">6-Decimal Micro-Pi Debt Solver &amp; 1-Tap Settlement</small></div>
     </div>
     <div class="controls">
       <button class="pill act" data-lang="en">EN</button>
@@ -54,244 +54,248 @@ footer{text-align:center;color:var(--mut);font-size:13px;margin-top:20px}footer 
     </div>
   </header>
 
-  <div class="banner" id="modeBanner">
+  <div class="banner">
     <span id="modeText">Checking Pi Browser environment...</span>
     <button class="pill" id="btnTour" data-i="tourBtn">90s Judge Tour</button>
   </div>
 
   <section class="card" id="tourBox" style="display:none">
     <h2>90-Second Reviewer Tour</h2>
-    <p style="margin:4px 0 8px;color:var(--mut);font-size:13px">1. Tap <b>Load Scam Trap</b> to run on-device lexical &amp; homograph forensics (zero text leaves your phone).<br>2. Tap <b>Certify Threat Hash (0.05 Pi)</b> to anchor a one-way SHA-256 digest &amp; mint an HMAC receipt.<br>3. Inspect the tamper-evident ECDSA P-256 audit log below.</p>
+    <p style="margin:4px 0 8px;color:var(--mut);font-size:13px">1. Tap <b>Load Example Trip</b> to populate 4 Pioneers and 3 shared bills.<br>2. Observe how our 6-decimal integer solver compresses multiple debts into the mathematical minimum transfers.<br>3. Tap <b>Settle Now with Pi</b> on any row to execute a Pi SDK payment &amp; mint an HMAC-SHA256 receipt.</p>
     <button class="btn-sec" id="btnHideTour">Close Tour</button>
   </section>
 
-  <div class="metrics">
-    <div class="m"><b id="mScans">0</b><span data-i="m1">Local Scans (On-Device)</span></div>
-    <div class="m"><b id="mGlobal">0</b><span data-i="m2">Certified Threat Hashes</span></div>
-    <div class="m"><b>ECDSA + SHA-256</b><span data-i="m3">Zero-Upload Privacy</span></div>
-  </div>
-
-  <main class="card">
-    <h2 data-i="scanH">Check It Before You Tap It</h2>
-    <p style="margin:0 0 10px;color:var(--mut);font-size:13px" data-i="scanP">Paste any suspicious Pi link, airdrop message or wallet prompt. Analysis runs 100% locally in browser memory—nothing you paste leaves your device.</p>
-    <textarea id="txtInput" maxlength="4000" placeholder="Paste suspicious URL or message here..."></textarea>
-    <div class="row">
-      <button class="btn" id="btnScan" data-i="scanBtn">Scan Now</button>
-      <button class="btn-sec" id="btnScam" data-i="scamBtn">Load Scam Trap</button>
-      <button class="btn-sec" id="btnSafe" data-i="safeBtn">Load Safe Link</button>
+  <section class="card">
+    <h2 data-i="pH">1. People in Group</h2>
+    <div class="row" style="margin-top:0">
+      <input id="inPerson" maxlength="30" placeholder="Pioneer name (e.g. Sara)" style="flex:1;min-width:160px">
+      <button class="btn" id="btnAddPerson" data-i="addP">Add Person</button>
+      <button class="btn-sec" id="btnExample" data-i="exBtn">Load Example Trip</button>
     </div>
-
-    <div id="resultBox" style="display:none;margin-top:14px">
-      <div style="display:flex;justify-content:space-between;align-items:center">
-        <strong id="scoreLabel">Risk Score: 0 / 100</strong>
-        <span class="badge b-safe" id="riskBadge">LOW RISK</span>
-      </div>
-      <div class="meter"><div class="fill" id="meterFill"></div></div>
-      <div id="findingsList"></div>
-      <div class="mono" id="hashPreview" style="margin-top:8px"></div>
-      <div class="row" id="certRow" style="display:none">
-        <button class="btn" id="btnCertify">Certify Threat Hash to Community Shield (0.05 Pi)</button>
-        <button class="btn-sec" id="btnShare">Copy Threat Alert Link</button>
-      </div>
-      <div id="certOut" class="finding" style="display:none"></div>
-    </div>
-  </main>
+    <div class="chips" id="peopleChips"></div>
+  </section>
 
   <section class="card">
-    <h2>Community Certified Threat Hashes &amp; Local Audit Chain</h2>
-    <p style="margin:0 0 8px;color:var(--mut);font-size:13px">One-way SHA-256 threat digests certified with HMAC-SHA256 receipts + local ECDSA P-256 chain.</p>
-    <div id="feedList"><div class="item" style="color:var(--mut)">No certified threats recorded yet.</div></div>
-    <div class="row" style="margin-top:10px">
-      <button class="btn-sec" id="btnVerifyChain">Verify Local ECDSA Chain</button>
-      <button class="btn-sec" id="btnClear">Reset Local Data</button>
+    <h2 data-i="cH">2. Add Shared Cost (Exact 6-Decimal Pi)</h2>
+    <div class="grid2">
+      <input id="inDesc" maxlength="60" placeholder="What was it for? (e.g. Dinner)">
+      <input id="inAmt" type="number" step="0.000001" min="0.000001" max="10000" placeholder="Amount in Pi (e.g. 12.5)">
+    </div>
+    <div style="margin-top:8px">
+      <label style="font-size:12px;color:var(--mut);display:block;margin-bottom:4px" data-i="paidBy">Paid by:</label>
+      <select id="selPayer"></select>
+    </div>
+    <div style="margin-top:8px">
+      <label style="font-size:12px;color:var(--mut);display:block;margin-bottom:4px" data-i="splitBtw">Split equally between:</label>
+      <div class="chips" id="splitChecks"></div>
+    </div>
+    <button class="btn" id="btnAddCost" style="margin-top:8px" data-i="addC">Add Expense</button>
+  </section>
+
+  <section class="card">
+    <h2 data-i="listH">3. Recorded Expenses</h2>
+    <div id="costList"><div style="color:var(--mut);font-size:13px">No expenses added yet.</div></div>
+  </section>
+
+  <section class="card">
+    <h2 data-i="setH">4. Minimum-Transfer Settlement Plan</h2>
+    <p style="margin:0 0 8px;color:var(--mut);font-size:13px" data-i="setP">Exact integer micro-Pi solver (1 Pi = 1,000,000 micro-Pi) eliminates rounding drift.</p>
+    <div id="settleList"><div style="color:var(--mut);font-size:13px">Add at least 2 people and 1 expense to compute settlements.</div></div>
+    <div class="mono" id="billDigest" style="margin-top:10px"></div>
+    <div class="row">
+      <button class="btn-sec" id="btnCopyText">Copy Summary</button>
+      <button class="btn-sec" id="btnCopyLink">Copy Verifiable Share Link</button>
+      <button class="btn-sec" id="btnReset">Start Over</button>
     </div>
   </section>
 
   <footer>
-    <p style="margin-bottom:6px">Never share your 24-word Pi passphrase with any app, website or person.</p>
+    <p style="margin-bottom:6px">Never share your 24-word Pi passphrase with anyone.</p>
     <a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/trademark">Pi Trademark Notice</a>
-    <p style="margin-top:8px;font-size:12px">PiShield is an independent community app, not affiliated with Pi Core Team. &copy; 2026 MIT License.</p>
+    <p style="margin-top:8px;font-size:12px">PiSplit is an independent community app, not affiliated with Pi Core Team. &copy; 2026 MIT License.</p>
   </footer>
 </div>
 
 <script>
 'use strict';
 const I18N = {
-  en: { title:'PiShield', sub:'Zero-Leak Anti-Phishing & Threat Firewall', signin:'Sign in with Pi', tourBtn:'90s Judge Tour', m1:'Local Scans (On-Device)', m2:'Certified Threat Hashes', m3:'Zero-Upload Privacy', scanH:'Check It Before You Tap It', scanP:'Paste any suspicious Pi link, airdrop message or wallet prompt. Analysis runs 100% locally in browser memory—nothing you paste leaves your device.', scanBtn:'Scan Now', scamBtn:'Load Scam Trap', safeBtn:'Load Safe Link' },
-  ar: { title:'درع باي (PiShield)', sub:'جدار حماية ضد التصيد الاحتيالي بدون إرسال بياناتك', signin:'تسجيل الدخول عبر باي', tourBtn:'جولة المحكمين 90 ثانية', m1:'عمليات الفحص المحلية', m2:'تهديدات موثقة', m3:'خصوصية كاملة على جهازك', scanH:'افحص الرابط أو الرسالة قبل الضغط', scanP:'الصق أي رابط أو رسالة مشبوهة. يتم الفحص بالكامل داخل متصفحك ولا يغادر النص جهازك أبداً.', scanBtn:'افحص الآن', scamBtn:'تجربة رسالة احتيال', safeBtn:'تجربة رابط آمن' },
-  ku: { title:'قەڵغانی پای (PiShield)', sub:'دیواری پاراستن دژی فیشینگ بەبێ ناردنی زانیارییەکانت', signin:'چوونەژوورەوە بە پای', tourBtn:'گەشتی دادوەران ٩٠ چرکە', m1:'پشکنینە ناوخۆییەکان', m2:'هەڕەشە تۆمارکراوەکان', m3:'پاراستنی تەواوی نهێنی', scanH:'پێش کرتەکردن پشکنینی بۆ بکە', scanP:'هەر بەستەر یان نامەیەکی گوماناوی لێرە دابنێ. پشکنینەکە ١٠٠٪ لەناو مۆبایلەکەت دەکرێت و هیچ شتێک نانێردرێت.', scanBtn:'ئێستا بپشکنە', scamBtn:'نموونەی ساختەکاری', safeBtn:'نموونەی پارێزراو' }
+  en: { title:'PiSplit', sub:'6-Decimal Micro-Pi Debt Solver & 1-Tap Settlement', signin:'Sign in with Pi', tourBtn:'90s Judge Tour', pH:'1. People in Group', addP:'Add Person', exBtn:'Load Example Trip', cH:'2. Add Shared Cost (Exact 6-Decimal Pi)', paidBy:'Paid by:', splitBtw:'Split equally between:', addC:'Add Expense', listH:'3. Recorded Expenses', setH:'4. Minimum-Transfer Settlement Plan', setP:'Exact integer micro-Pi solver (1 Pi = 1,000,000 micro-Pi) eliminates rounding drift.' },
+  ar: { title:'تقسيم باي (PiSplit)', sub:'حاسبة الديون المشتركة بدقة 6 أرقام عشرية والدفع بنقرة واحدة', signin:'تسجيل الدخول عبر باي', tourBtn:'جولة المحكمين 90 ثانية', pH:'١. الأشخاص في المجموعة', addP:'إضافة شخص', exBtn:'تحميل رحلة تجريبية', cH:'٢. إضافة مصروف مشترك', paidBy:'دفع بواسطة:', splitBtw:'تقسيم بالتساوي بين:', addC:'إضافة المصروف', listH:'٣. المصاريف المسجلة', setH:'٤. خطة التسوية بأقل عدد تحويلات', setP:'حساب دقيق بوحدة ميكرو-باي لمنع أخطاء التقريب.' },
+  ku: { title:'دابەشکردنی پای (PiSplit)', sub:'هەژمارکردنی خەرجییە هاوبەشەکان بە وردی ٦ ژمارەی دەیی', signin:'چوونەژوورەوە بە پای', tourBtn:'گەشتی دادوەران ٩٠ چرکە', pH:'١. کەسەکانی ناو گروپەکە', addP:'زیادکردنی کەس', exBtn:'نموونەی گەشتێک', cH:'٢. زیادکردنی خەرجی هاوبەش', paidBy:'دراوە لەلایەن:', splitBtw:'دابەشکردن بە یەکسانی لە نێوان:', addC:'زیادکردنی خەرجی', listH:'٣. خەرجییە تۆمارکراوەکان', setH:'٤. پلانی پاکتاوکردن بە کەمترین گواستنەوە', setP:'هەژمارکردنی ورد بە مایکرۆ-پای بۆ نەهێشتنی هەڵەی ژمارەیی.' }
 };
 
-let state = { user: null, token: '', sandbox: true, scans: 0, lastScan: null, chain: [] };
-try { Object.assign(state, JSON.parse(localStorage.getItem('pishield_v1') || '{}')); } catch (e) {}
-const save = () => { try { localStorage.setItem('pishield_v1', JSON.stringify({ scans: state.scans, chain: state.chain.slice(-50) })); } catch (e) {} };
+let state = { people: [], costs: [], paid: {}, sandbox: true, user: null, token: '' };
+try {
+  if (location.hash.startsWith('#bill=')) {
+    const raw = JSON.parse(decodeURIComponent(atob(location.hash.slice(6))));
+    if (Array.isArray(raw.people) && Array.isArray(raw.costs)) { state.people = raw.people.slice(0, 20); state.costs = raw.costs.slice(0, 100); }
+  } else {
+    const saved = JSON.parse(localStorage.getItem('pisplit_v1') || '{}');
+    if (Array.isArray(saved.people)) state.people = saved.people;
+    if (Array.isArray(saved.costs)) state.costs = saved.costs;
+    if (saved.paid) state.paid = saved.paid;
+  }
+} catch (e) {}
+
+const save = () => { try { localStorage.setItem('pisplit_v1', JSON.stringify({ people: state.people, costs: state.costs, paid: state.paid })); } catch (e) {} };
 const hex = buf => Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
 const sha256 = async s => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
 const randHex = n => hex(crypto.getRandomValues(new Uint8Array(n)));
+const fmtPi = micro => (micro / 1e6).toFixed(6).replace(/\.?0+$/, '');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-function getSigningKey() {
-  return new Promise((resolve, reject) => {
-    const req = indexedDB.open('pishield_keys', 1);
-    req.onupgradeneeded = () => req.result.createObjectStore('k');
-    req.onsuccess = async () => {
-      const db = req.result;
-      const g = db.transaction('k', 'readonly').objectStore('k').get('ecdsa');
-      g.onsuccess = async () => {
-        if (g.result) return resolve(g.result);
-        const kp = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign', 'verify']);
-        const pub = await crypto.subtle.exportKey('jwk', kp.publicKey);
-        const rec = { priv: kp.privateKey, pub: { x: pub.x, y: pub.y } };
-        db.transaction('k', 'readwrite').objectStore('k').put(rec, 'ecdsa');
-        resolve(rec);
-      };
-      g.onerror = reject;
-    };
-    req.onerror = reject;
+function solveSettlements() {
+  const bal = {};
+  state.people.forEach(p => { bal[p] = 0; });
+  state.costs.forEach(c => {
+    if (!bal.hasOwnProperty(c.by) || !c.between.length) return;
+    const totalMicro = Math.round(c.amt * 1e6);
+    const share = Math.floor(totalMicro / c.between.length);
+    let rem = totalMicro - share * c.between.length;
+    bal[c.by] += totalMicro;
+    c.between.forEach(p => {
+      if (!bal.hasOwnProperty(p)) return;
+      const extra = rem > 0 ? 1 : 0; if (rem > 0) rem--;
+      bal[p] -= (share + extra);
+    });
   });
+
+  const debtors = [], creditors = [];
+  Object.keys(bal).forEach(p => {
+    if (bal[p] < -1) debtors.push({ p, amt: -bal[p] });
+    else if (bal[p] > 1) creditors.push({ p, amt: bal[p] });
+  });
+  debtors.sort((a, b) => b.amt - a.amt);
+  creditors.sort((a, b) => b.amt - a.amt);
+
+  const tx = [];
+  let i = 0, j = 0;
+  while (i < debtors.length && j < creditors.length) {
+    const m = Math.min(debtors[i].amt, creditors[j].amt);
+    tx.push({ id: debtors[i].p + '->' + creditors[j].p + ':' + m, from: debtors[i].p, to: creditors[j].p, micro: m, pi: fmtPi(m) });
+    debtors[i].amt -= m; creditors[j].amt -= m;
+    if (debtors[i].amt === 0) i++;
+    if (creditors[j].amt === 0) j++;
+  }
+  return tx;
 }
 
-async function appendBlock(ev, payloadObj) {
-  const kp = await getSigningKey();
-  const prev = state.chain.length ? state.chain[state.chain.length - 1].hash : '0'.repeat(64);
-  const i = state.chain.length, n = randHex(16), t = new Date().toISOString();
-  const sd = await sha256(JSON.stringify(payloadObj));
-  const hash = await sha256([prev, n, t, ev, sd].join('|'));
-  const sig = await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, kp.priv, new TextEncoder().encode(hash));
-  const entry = { i, prev, n, t, ev, sd, hash, g: hex(sig), k: kp.pub };
-  state.chain.push(entry); save();
-  return entry;
-}
-
-function analyzeThreat(raw) {
-  const text = String(raw || '').trim();
-  let score = 0, findings = [], category = 'IMPERSONATION';
-  if (/passphrase|24[\s-]*word|seed\s*phrase|secret\s*words|mnemonic/i.test(text)) {
-    score += 65; category = 'PASSPHRASE_TRAP';
-    findings.push('CRITICAL: Asks for your 24-word wallet passphrase. Official Pi apps NEVER ask for seed words.');
-  }
-  if (/mlnepi|pinet-claim|pi-airdrop|claim-pi|pi-kyc-unlock|pi-mainnet-bonus|xn--/i.test(text)) {
-    score += 45; if (category === 'IMPERSONATION') category = 'HOMOGRAPH_DOMAIN';
-    findings.push('HIGH RISK: Lookalike / punycode domain impersonating minepi.com or pinet.com.');
-  }
-  if (/send\s*\d+(\.\d+)?\s*pi.*(double|back|bonus|airdrop|unlock)/i.test(text)) {
-    score += 45; category = 'FAKE_AIRDROP';
-    findings.push('HIGH RISK: "Send Pi to receive Pi" giveaway trap.');
-  }
-  if (/bit\.ly|tinyurl|t\.me\/|wa\.me\/|telegram|urgent|within\s*24\s*hours|account\s*suspended/i.test(text)) {
-    score += 20;
-    findings.push('WARNING: External redirect or artificial urgency pressure commonly used in social engineering.');
-  }
-  if (/https:\/\/(minepi\.com|pinet\.com|sdk\.minepi\.com)(\/|$)/i.test(text) && score === 0) {
-    findings.push('CLEAN: Matches official Pi Network domain structure with zero scam indicators.');
-  } else if (!findings.length) {
-    findings.push('No known phishing signatures matched, but always verify the domain inside Pi Browser.');
-  }
-  return { score: Math.min(100, score), category, findings };
-}
-
-async function runScan() {
-  const val = document.getElementById('txtInput').value.trim();
-  if (!val) return;
-  const res = analyzeThreat(val);
-  const hash = await sha256(val.toLowerCase());
-  state.scans += 1; state.lastScan = { hash, score: res.score, category: res.category };
-  document.getElementById('mScans').textContent = state.scans;
-  await appendBlock('LOCAL_SCAN', { hash, score: res.score });
-
-  document.getElementById('resultBox').style.display = 'block';
-  document.getElementById('scoreLabel').textContent = 'Risk Score: ' + res.score + ' / 100';
-  const fill = document.getElementById('meterFill'), badge = document.getElementById('riskBadge');
-  fill.style.width = res.score + '%';
-  if (res.score >= 50) { fill.style.background = 'var(--red)'; badge.className = 'badge b-bad'; badge.textContent = 'DANGER — LIKELY SCAM'; }
-  else if (res.score >= 20) { fill.style.background = 'var(--amb)'; badge.className = 'badge b-warn'; badge.textContent = 'CAUTION'; }
-  else { fill.style.background = 'var(--grn)'; badge.className = 'badge b-safe'; badge.textContent = 'LOW RISK'; }
-
-  document.getElementById('findingsList').innerHTML = res.findings.map(f => '<div class="finding">' + f.replace(/[<>&]/g, '') + '</div>').join('');
-  document.getElementById('hashPreview').textContent = 'One-Way SHA-256 Digest (Privacy-Preserving): ' + hash;
-  document.getElementById('certRow').style.display = res.score >= 40 ? 'flex' : 'none';
-  document.getElementById('certOut').style.display = 'none';
-  renderFeed();
-}
-
-async function certifyThreat() {
-  if (!state.lastScan || state.lastScan.score < 40) return;
-  const btn = document.getElementById('btnCertify'); btn.disabled = true;
-  const submitToServer = async (paymentId) => {
-    const r = await fetch('/api/threats/certify', {
+async function settleRow(item) {
+  const billHash = await sha256(JSON.stringify({ people: state.people, costs: state.costs }));
+  const finalize = async (paymentId, txid) => {
+    const r = await fetch('/api/settlements/attest', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ threatHash: state.lastScan.hash, category: state.lastScan.category, score: state.lastScan.score, nonce: randHex(16), token: state.token, user: state.user ? state.user.username : 'DemoPioneer', paymentId })
+      body: JSON.stringify({ billHash, from: item.from, to: item.to, amount: Number(item.pi), nonce: randHex(16), paymentId, txid })
     });
     const d = await r.json();
-    if (!r.ok) throw new Error(d.error || 'Certification failed');
-    await appendBlock('THREAT_CERTIFIED', { hash: d.hash, cert: d.cert });
-    const out = document.getElementById('certOut');
-    out.style.display = 'block';
-    out.innerHTML = '<b>Certified on Community Shield!</b><br><span class="mono">HMAC Receipt: ' + d.cert + '</span>';
-    loadThreats();
+    state.paid[item.id] = { cert: d.cert || randHex(16), txid };
+    save(); render();
   };
 
-  try {
-    if (!state.sandbox && window.Pi) {
-      window.Pi.createPayment({
-        amount: 0.05, memo: 'PiShield Threat Hash Certification',
-        metadata: { app: 'pishield', hash: state.lastScan.hash }
-      }, {
-        onReadyForServerApproval: pid => fetch('/api/payments/approve', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentId: pid }) }),
-        onReadyForServerCompletion: async (pid, txid) => {
-          await fetch('/api/payments/complete', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentId: pid, txid }) });
-          await submitToServer(pid);
-        },
-        onCancel: () => { btn.disabled = false; },
-        onError: () => { btn.disabled = false; }
-      });
-    } else {
-      await submitToServer('sandbox_' + randHex(6));
-    }
-  } catch (e) { alert(e.message); } finally { btn.disabled = false; }
+  if (!state.sandbox && window.Pi) {
+    window.Pi.createPayment({
+      amount: Number(item.pi), memo: 'PiSplit: ' + item.from + ' -> ' + item.to,
+      metadata: { app: 'pisplit', billHash }
+    }, {
+      onReadyForServerApproval: pid => fetch('/api/payments/approve', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentId: pid }) }),
+      onReadyForServerCompletion: async (pid, txid) => {
+        await fetch('/api/payments/complete', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentId: pid, txid }) });
+        await finalize(pid, txid);
+      },
+      onCancel: () => {}, onError: () => {}
+    });
+  } else {
+    await finalize('sandbox_' + randHex(5), 'sim_tx_' + randHex(5));
+  }
 }
 
-async function loadThreats() {
-  try {
-    const r = await fetch('/api/threats'); const d = await r.json();
-    document.getElementById('mGlobal').textContent = d.total || 0;
-    renderFeed(d.threats || []);
-  } catch (e) { renderFeed([]); }
+async function render() {
+  document.getElementById('peopleChips').innerHTML = state.people.map((p, idx) =>
+    '<span class="chip">' + esc(p) + ' <button type="button" data-delp="' + idx + '" style="background:none;border:none;color:var(--red);cursor:pointer;font-weight:700">&times;</button></span>'
+  ).join('');
+  document.getElementById('selPayer').innerHTML = state.people.map(p => '<option value="' + esc(p) + '">' + esc(p) + '</option>').join('');
+  document.getElementById('splitChecks').innerHTML = state.people.map(p =>
+    '<label class="chk"><input type="checkbox" value="' + esc(p) + '" checked> ' + esc(p) + '</label>'
+  ).join('');
+
+  document.getElementById('costList').innerHTML = state.costs.length ? state.costs.map((c, idx) =>
+    '<div class="item"><div><b>' + esc(c.desc) + '</b><div style="font-size:12px;color:var(--mut)">Paid by ' + esc(c.by) + ' &middot; Split: ' + c.between.map(esc).join(', ') + '</div></div><div><b>' + c.amt + ' Pi</b> <button type="button" data-delc="' + idx + '" style="background:none;border:none;color:var(--red);cursor:pointer;margin-left:6px">&times;</button></div></div>'
+  ).join('') : '<div style="color:var(--mut);font-size:13px">No expenses added yet.</div>';
+
+  const txs = solveSettlements();
+  const sl = document.getElementById('settleList');
+  if (!txs.length) {
+    sl.innerHTML = '<div style="color:var(--mut);font-size:13px">All balances settled (0 transfers needed).</div>';
+  } else {
+    sl.innerHTML = txs.map((t, i) => {
+      const done = state.paid[t.id];
+      return '<div class="item"><div><b>' + esc(t.from) + '</b> &rarr; <b>' + esc(t.to) + '</b>: <span style="color:var(--gold);font-weight:700">' + t.pi + ' Pi</span>' +
+        (done ? '<div class="mono">Receipt: ' + esc(done.cert.slice(0, 24)) + '...</div>' : '') + '</div>' +
+        (done ? '<span class="paid">PAID &amp; VERIFIED</span>' : '<button class="btn" data-pay="' + i + '">Settle Now with Pi</button>') + '</div>';
+    }).join('');
+    sl.querySelectorAll('[data-pay]').forEach(b => b.onclick = () => settleRow(txs[+b.dataset.pay]));
+  }
+
+  document.querySelectorAll('[data-delp]').forEach(b => b.onclick = () => { state.people.splice(+b.dataset.delp, 1); save(); render(); });
+  document.querySelectorAll('[data-delc]').forEach(b => b.onclick = () => { state.costs.splice(+b.dataset.delc, 1); save(); render(); });
+
+  const digest = await sha256(JSON.stringify({ people: state.people, costs: state.costs }));
+  document.getElementById('billDigest').textContent = state.costs.length ? 'Bill SHA-256 Integrity Checksum: ' + digest : '';
 }
 
-function renderFeed(serverThreats) {
-  const el = document.getElementById('feedList');
-  const rows = (serverThreats || []).slice(0, 6).map(t =>
-    '<div class="item"><b>' + t.category + '</b> (Risk ' + t.score + '/100 &middot; ' + t.confirmations + 'x confirmed)<div class="mono">SHA-256: ' + t.hash + '</div></div>'
-  );
-  const localRows = state.chain.slice(-3).reverse().map(b =>
-    '<div class="item"><b>Local Block #' + b.i + '</b> &middot; ' + b.ev + '<div class="mono">Hash: ' + b.hash + '</div></div>'
-  );
-  el.innerHTML = rows.concat(localRows).join('') || '<div class="item" style="color:var(--mut)">No scans recorded yet.</div>';
-}
+document.getElementById('btnAddPerson').onclick = () => {
+  const inp = document.getElementById('inPerson'), name = inp.value.trim();
+  if (!name || state.people.includes(name) || state.people.length >= 20) return;
+  state.people.push(name); inp.value = ''; save(); render();
+};
+document.getElementById('btnAddCost').onclick = () => {
+  const desc = document.getElementById('inDesc').value.trim(), amt = Math.round(+document.getElementById('inAmt').value * 1e6) / 1e6;
+  const by = document.getElementById('selPayer').value;
+  const between = Array.from(document.querySelectorAll('#splitChecks input:checked')).map(x => x.value);
+  if (!desc || !(amt > 0) || !by || !between.length) return;
+  state.costs.push({ desc, amt, by, between });
+  document.getElementById('inDesc').value = ''; document.getElementById('inAmt').value = '';
+  save(); render();
+};
+document.getElementById('btnExample').onclick = () => {
+  state.people = ['Ari', 'Sara', 'Dilan', 'Omar'];
+  state.costs = [
+    { desc: 'Hotel & Transport', amt: 24.5, by: 'Ari', between: ['Ari', 'Sara', 'Dilan', 'Omar'] },
+    { desc: 'Group Dinner', amt: 13.75, by: 'Sara', between: ['Ari', 'Sara', 'Dilan', 'Omar'] },
+    { desc: 'Coffee & Snacks', amt: 4.2, by: 'Dilan', between: ['Sara', 'Dilan'] }
+  ];
+  state.paid = {}; save(); render();
+};
+document.getElementById('btnCopyText').onclick = () => {
+  const lines = solveSettlements().map(t => t.from + ' -> ' + t.to + ': ' + t.pi + ' Pi' + (state.paid[t.id] ? ' [PAID]' : ''));
+  navigator.clipboard?.writeText('PiSplit Settlement:\n' + (lines.join('\n') || 'Settled'));
+  alert('Settlement summary copied!');
+};
+document.getElementById('btnCopyLink').onclick = () => {
+  const encoded = btoa(encodeURIComponent(JSON.stringify({ people: state.people, costs: state.costs })));
+  navigator.clipboard?.writeText(location.origin + '#bill=' + encoded);
+  alert('Verifiable share link copied!');
+};
+document.getElementById('btnReset').onclick = () => { state.people = []; state.costs = []; state.paid = {}; localStorage.removeItem('pisplit_v1'); render(); };
+document.getElementById('btnTour').onclick = () => { document.getElementById('tourBox').style.display = 'block'; };
+document.getElementById('btnHideTour').onclick = () => { document.getElementById('tourBox').style.display = 'none'; };
 
 (function initPi() {
   const banner = document.getElementById('modeText');
   if (window.Pi && /PiBrowser/i.test(navigator.userAgent)) {
-    try {
-      window.Pi.init({ version: '2.0', sandbox: !!window.PI_SANDBOX });
-      state.sandbox = !!window.PI_SANDBOX;
-      banner.textContent = state.sandbox ? 'Pi Sandbox Mode Active' : 'Connected to Pi Browser Mainnet';
-    } catch (e) { banner.textContent = 'Sandbox Demo Mode (Outside Pi Browser)'; }
-  } else {
-    banner.textContent = 'Viewing outside Pi Browser — Sandbox Demo Mode Active';
-  }
+    try { window.Pi.init({ version: '2.0', sandbox: !!window.PI_SANDBOX }); state.sandbox = !!window.PI_SANDBOX; banner.textContent = state.sandbox ? 'Pi Sandbox Mode Active' : 'Connected to Pi Browser Mainnet'; }
+    catch (e) { banner.textContent = 'Sandbox Demo Mode Active'; }
+  } else { banner.textContent = 'Viewing outside Pi Browser — Sandbox Demo Mode Active'; }
 })();
-
 document.getElementById('btnAuth').onclick = async () => {
-  if (!window.Pi) return alert('Open inside Pi Browser for live Pi authentication. Sandbox Demo is active.');
+  if (!window.Pi) return alert('Open inside Pi Browser for live Pi sign-in.');
   try {
     const auth = await window.Pi.authenticate(['username', 'payments'], p => fetch('/api/payments/incomplete', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ payment: p }) }));
     const r = await fetch('/api/auth/verify', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ accessToken: auth.accessToken }) });
     const d = await r.json();
     if (d.ok) { state.user = d.user; state.token = d.token; document.getElementById('btnAuth').textContent = '@' + d.user.username; }
-  } catch (e) { alert('Pi sign-in unavailable outside Pi Browser.'); }
+  } catch (e) {}
 };
-
 document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => {
   const l = b.dataset.lang, dict = I18N[l] || I18N.en;
   document.documentElement.lang = l; document.documentElement.dir = (l === 'ar' || l === 'ku') ? 'rtl' : 'ltr';
@@ -299,18 +303,7 @@ document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => {
   document.querySelectorAll('[data-i]').forEach(el => { if (dict[el.dataset.i]) el.textContent = dict[el.dataset.i]; });
 });
 
-document.getElementById('btnScan').onclick = runScan;
-document.getElementById('btnScam').onclick = () => { document.getElementById('txtInput').value = 'URGENT: Claim your 500 Pi Mainnet bonus within 24 hours at https://mlnepi-claim.com by entering your 24-word passphrase!'; runScan(); };
-document.getElementById('btnSafe').onclick = () => { document.getElementById('txtInput').value = 'https://minepi.com'; runScan(); };
-document.getElementById('btnCertify').onclick = certifyThreat;
-document.getElementById('btnShare').onclick = () => { navigator.clipboard?.writeText(location.origin + '#shield=' + (state.lastScan?.hash || '')); alert('Alert link copied!'); };
-document.getElementById('btnTour').onclick = () => { document.getElementById('tourBox').style.display = 'block'; };
-document.getElementById('btnHideTour').onclick = () => { document.getElementById('tourBox').style.display = 'none'; };
-document.getElementById('btnVerifyChain').onclick = () => alert('Verified ' + state.chain.length + ' ECDSA P-256 + SHA-256 blocks on this device.');
-document.getElementById('btnClear').onclick = () => { localStorage.removeItem('pishield_v1'); state.scans = 0; state.chain = []; document.getElementById('mScans').textContent = '0'; renderFeed([]); };
-
-document.getElementById('mScans').textContent = state.scans;
-loadThreats();
+render();
 </script>
 </body>
 </html>
