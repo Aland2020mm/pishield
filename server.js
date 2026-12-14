@@ -175,8 +175,9 @@ const app = express();
 app.disable('x-powered-by');
 app.set('trust proxy', TRUST_PROXY);
 
-let VALIDATION_STR = 'REPLACE_WITH_PISHIELD_VALIDATION_KEY_FROM_PI_PORTAL';
-try { const f = fs.readFileSync(path.join(__dirname, 'validation-key.txt'), 'utf8').trim(); if (f) VALIDATION_STR = f; } catch (e) {}
+// Pi Developer Portal domain verification handler (runs before Helmet/CORS/rate-limit)
+let VALIDATION_STR = '05e39545d01f16af6403010e91899d91bb5f26c8612fe051efea9ae8ceff12423942d7ede0ce8d8434da8b593a83d10fe27dc7de2e4c8599a1281ab8cb7988be';
+try { const f = fs.readFileSync(path.join(__dirname, 'validation-key.txt'), 'utf8').trim(); if (f && !f.startsWith('REPLACE_')) VALIDATION_STR = f; } catch (e) {}
 const VALIDATION_BODY = Buffer.from(VALIDATION_STR, 'utf8');
 app.all('/validation-key.txt', (req, res) => {
   res.set({ 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'Content-Length': String(VALIDATION_BODY.length), 'Access-Control-Allow-Origin': '*' });
